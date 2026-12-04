@@ -1,5 +1,9 @@
 # KUSANAGI
 
+<p align="center">
+  <img src="docs/assets/kusanagi-logo.png" alt="KUSANAGI logo with an eight-headed dragon surrounding a cell and Susanoo holding a sword" width="480">
+</p>
+
 **Knowledge-guided Unified Single-cell Analysis of Networks, Accessibility, Genomes and Immunity**
 
 *Connecting cellular lineage, regulatory programs and cell state.*
