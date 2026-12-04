@@ -1,7 +1,7 @@
 # KUSANAGI
 
 <p align="center">
-  <img src="docs/assets/kusanagi-logo.png" alt="KUSANAGI logo with an eight-headed dragon surrounding a cell and Susanoo holding a sword" width="480">
+  <img src="docs/assets/kusanagi-logo.webp" alt="KUSANAGI emblem showing an eight-headed dragon around a stylized cell, DNA and RNA, with a sword-bearing figure" width="480">
 </p>
 
 **Knowledge-guided Unified Single-cell Analysis of Networks, Accessibility, Genomes and Immunity**
