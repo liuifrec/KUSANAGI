@@ -19,7 +19,12 @@ During the planning hold, maintain project organization and planning documentati
 - Standard scRFU assignments are TRB-specific. BCR preprocessing does not establish a BCR RFU model.
 - Use suitable junction-supporting assays for circRNA. Gene-activity proxies and transferred expression are not measured RNA.
 - Do not infer a query cell's receptor identity from a public reference state. Keep mtDNA groups, receptor clonotypes, RFUs and cell states distinct.
+- Include optional cell–cell communication, gene-network, CyTOF and spatial applications as documented on 15 December 2026. Scope expansion is planning work and does not activate substantive development.
+- Keep molecular-state similarity, gene regulation, candidate signaling and physical tissue neighborhoods distinct. Preserve the evidence type and biological context of every link.
+- CyTOF measurements are panel-limited protein-marker signals. Spatial measurements retain their cell/spot resolution and specimen coordinates; public references cannot supply observed tissue positions for unrelated query cells.
+- Record donor-level replication, technical nesting, reference uncertainty and shared evidence between modules. Method agreement based on reused data or priors is not independent validation.
 
 ## Repository practice
 
 Keep raw/processed biological data, participant metadata, private manuscripts, credentials and generated large outputs outside the repository. Record source accessions, versions, input contracts and reproducibility information in documentation. The initial repository has no software release or completed scientific analysis; do not claim otherwise.
+

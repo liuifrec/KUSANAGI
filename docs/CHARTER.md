@@ -26,6 +26,12 @@ These relationships are associations unless the available design supports strong
 
 **Nuclear-genome integration** will use donor, sample or cell linkage at the resolution actually supported by the data. Bulk genomic measurements must not silently become observed single-cell genotypes.
 
+**Gene networks and cell–cell communication** will relate changing states to candidate intracellular programs and sender–receiver relationships. CellPhoneDB is the first proposed communication adapter. Network definitions, measured inputs, biological context and inferential support remain explicit; existing COMET and scGeo interpretation workflows provide complementary starting points.
+
+**CyTOF** will extend the design to targeted protein phenotypes through a documented workflow from FCS quality control to native protein-state geometry and donor-level comparisons. **Spatial assays** will add physical neighborhoods and tissue context at their actual measurement resolution. Detailed designs are in [CyTOF pipeline design](CYTOF_PIPELINE.md) and [network and spatial design](NETWORKS_AND_SPATIAL.md).
+
+These extensions are optional. Each application selects a bounded question, compatible data and a reviewable result; completion of every modality is not required for an initial application.
+
 ## Evidence standards
 
 The framework will distinguish measured modalities, exact within-sample joins, cross-dataset state correspondence and model-derived estimates. Public receptor assignments remain attached to cells with measured receptors. An ATAC cell's similarity to an RFU-associated reference program is not an observed RFU assignment.
@@ -39,3 +45,4 @@ The project begins with public planning documents. Publication of the current ma
 **Substantive development starts after all manuscripts in that portfolio are published.** The 2027 designation is a goal horizon, not a scheduled activation date. No deadline or publication outcome is assumed in this charter. The owner can explicitly revise the project sequence later.
 
 Planning documents may be organized during the hold. The existence of the repository does not establish a software capability, completed analysis or scientific result.
+
